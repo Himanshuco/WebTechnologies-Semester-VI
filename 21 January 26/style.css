@@ -1,0 +1,28 @@
+/* Element Selector */
+p{
+    color: green;
+    font-size: 16px;
+}
+/* Class Selector */
+.text{
+    font-weight: bold;
+    font-style: italic;
+    color:chartreuse;
+}
+/* ID Selector */
+#unique{
+    text-decoration: underline;
+    color: red;
+}
+
+/* Font Styling */
+.container{
+    font-size: 20px;
+    font-weight: 700;
+    font-family: sans-serif;
+    text-align: center;
+    text-decoration: underline;
+    text-transform: uppercase;
+    line-height: 2;
+    letter-spacing: 10px;
+}

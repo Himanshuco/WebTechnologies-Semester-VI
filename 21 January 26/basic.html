@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cascading Style Sheet</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: yellow;
+            margin: 20px;
+        }
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- CSS : Styling the Web Page -->
+    <!-- How to link Css -->
+    <!-- 1. Inline Css -->
+    <h1 style="background-color:white; text-align:center;">This heading is using Inline CSS</h1>
+    <!-- 2. Style Tag / Internal Css -->
+
+    <!-- 3. External Css -->
+    <p>This is a paragraph styled using external CSS.</p>
+    <!-- Priority Order : Inline CSS > Internal CSS > External CSS -->
+    <!-- WHY ? : Because Inline CSS has the highest specificity, followed by Internal CSS, and then External CSS. -->
+    <!-- Reason : Because document is read from top to bottom So it applies External Css then Internal Css then Inline Css (But the changes are very fast so you don't notice the order and only see the final result(Inline CSS)) -->
+
+    <!-- Selector Types : 1. Element Selector 2. Class Selector 3. ID Selector -->
+    <!-- Priority Order : ID Selector > Class Selector > Element Selector -->
+    <!-- Class Selector -->
+    <p class="text">This paragraph is using Class Selector.</p>
+    <!-- ID Selector -->
+     <h1>Font Properties :</h1>
+    <p id="unique" >This paragraph is using ID Selector.</p>
+    <p class="container">Lorem ipsum dolor sit amet consectetur adipisicing elit. A qui eius amet, quisquam aliquid assumenda id in fugit modi dolorem, sunt ipsa debitis ipsum vero. Saepe officia debitis culpa quas.</p>
+</body>
+
+</html>
